@@ -85,11 +85,11 @@ A 17-table relational schema normalized to 3NF, modeling a distributor's catalog
 
 `MySQL`
 
-### [Active Suspension System Identification](https://github.com/raulpop-codes/active-suspension-system-identification) <sub>· in progress</sub>
+### [Active Suspension System Identification](https://github.com/raulpop-codes/Dynamic-System-Identification) <sub>· in progress</sub>
 
-System identification on an active suspension: a second-order model fitted by linear regression on the damped response envelope, then state-space and transfer-function representations validated against filtered measured data. Built to grow with more identification methods over time.
+Six identification methods applied to two processes modelled in Simulink. For an active suspension: linear regression on the step-response envelope and chirp resonance analysis, with state-space models at 1.25% and 3.2% normalized mean error respectively. For an HDD microactuator excited with a PRBS: ARMAX, Box-Jenkins, FIR and state-space models compared on validation data and residual tests — ARMAX was the one that passed both, at 82.9% FIT with 22 parameters.
 
-`MATLAB` · `Simulink`
+`MATLAB` · `Simulink` · 'System Identification Toolbox'
 
 ---
 
