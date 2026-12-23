@@ -79,17 +79,17 @@ Desktop inventory and crafting manager tracking 600+ resources and items, aggreg
 
 `Java 21` · `Swing` · `MySQL` · `Redis` · `Docker`
 
-### [Microcontroller Distributor Database](https://github.com/raulpop-codes/MicrocontrollerFirmDatabase) [![CI](https://img.shields.io/github/actions/workflow/status/raulpop-codes/MicrocontrollerFirmDatabase/ci.yml?style=flat-square&label=CI&labelColor=0E2A1F&color=0E2A1F)](https://github.com/raulpop-codes/MicrocontrollerFirmDatabase/actions/workflows/ci.yml)
-
-A 17-table relational schema normalized to 3NF, modeling a distributor's catalog, suppliers, quality testing and sales pipeline, with three many-to-many relationships resolved through junction tables. Business rules are enforced at schema level — PK/FK, UNIQUE, CHECK with REGEXP validation, a BEFORE INSERT trigger and four analytical reporting views.
-
-`MySQL`
-
 ### [Dynamic System Identification](https://github.com/raulpop-codes/Dynamic-System-Identification) 
 
 Six identification methods applied to two processes modelled in Simulink. For an active suspension: linear regression on the step-response envelope and chirp resonance analysis, with state-space models at 1.25% and 3.2% normalized mean error respectively. For an HDD microactuator excited with a PRBS: ARMAX, Box-Jenkins, FIR and state-space models compared on validation data and residual tests — ARMAX was the one that passed both, at 82.9% FIT with 22 parameters.
 
 `MATLAB` · `Simulink` · `System Identification Toolbox`
+
+### [Microcontroller Distributor Database](https://github.com/raulpop-codes/MicrocontrollerFirmDatabase) [![CI](https://img.shields.io/github/actions/workflow/status/raulpop-codes/MicrocontrollerFirmDatabase/ci.yml?style=flat-square&label=CI&labelColor=0E2A1F&color=0E2A1F)](https://github.com/raulpop-codes/MicrocontrollerFirmDatabase/actions/workflows/ci.yml)
+
+A 17-table relational schema normalized to 3NF, modeling a distributor's catalog, suppliers, quality testing and sales pipeline, with three many-to-many relationships resolved through junction tables. Business rules are enforced at schema level — PK/FK, UNIQUE, CHECK with REGEXP validation, a BEFORE INSERT trigger and four analytical reporting views.
+
+`MySQL`
 
 ---
 
