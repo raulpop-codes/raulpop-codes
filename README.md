@@ -14,7 +14,7 @@ I'm in my third year of **Automation and Applied Informatics** at the *Faculty o
 
 My projects tend to sit on both sides of that line: a C++ tool that does root locus, Bode and Runge–Kutta simulation with a math library written from scratch; a Java inventory manager with Redis-backed sessions and rate limiting; a 17-table MySQL schema with business rules enforced at schema level; and a live .NET workout app deployed on Oracle Cloud behind Caddy and Cloudflare.
 
-Lately I've been working on **system identification in MATLAB/Simulink** — fitting a second-order model to an active suspension from its damped response, then validating state-space and transfer-function forms against measured data.
+Lately I've been working on modelling from data: **system identification in MATLAB/Simulink**, and a university course project applying **machine learning to EEG data** in Python.
 
 Outside work: sci-fi and fantasy, guitar, the gym and cooking.
 
@@ -32,6 +32,7 @@ Outside work: sci-fi and fantasy, guitar, the gym and cooking.
 ![C++](https://img.shields.io/badge/C++-0E2A1F?style=for-the-badge&logo=cplusplus&logoColor=3FB27F)
 ![SQL](https://img.shields.io/badge/SQL-0E2A1F?style=for-the-badge&logo=mysql&logoColor=3FB27F)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0E2A1F?style=for-the-badge&logo=mathworks&logoColor=3FB27F)
+![Python](https://img.shields.io/badge/Python-0E2A1F?style=for-the-badge&logo=python&logoColor=3FB27F)
 
 **Frameworks & Libraries**
 
@@ -84,6 +85,12 @@ Desktop inventory and crafting manager tracking 600+ resources and items, aggreg
 Six identification methods applied to two processes modelled in Simulink. For an active suspension: linear regression on the step-response envelope and chirp resonance analysis, with state-space models at 1.25% and 3.2% normalized mean error respectively. For an HDD microactuator excited with a PRBS: ARMAX, Box-Jenkins, FIR and state-space models compared on validation data and residual tests — ARMAX was the one that passed both, at 82.9% FIT with 22 parameters.
 
 `MATLAB` · `Simulink` · `System Identification Toolbox`
+
+### [EEG Psychiatric Disorders Identification](https://github.com/raulpop-codes/EEG-Psychiatric-Disorders-Identification)
+
+Can resting-state EEG from 945 subjects tell whether someone has a psychiatric disorder, and which one? Demographics alone look strong (0.855 ROC-AUC) but fall to 0.420 once groups are matched on IQ, age and education, while the EEG model holds at 0.793. Naming the disorder family is much harder (0.332 balanced accuracy on 7 classes, chance 0.143), and the detectors did not transfer to patients from other hospitals.
+
+`Python` · `scikit-learn`
 
 ### [Microcontroller Distributor Database](https://github.com/raulpop-codes/MicrocontrollerFirmDatabase) [![CI](https://img.shields.io/github/actions/workflow/status/raulpop-codes/MicrocontrollerFirmDatabase/ci.yml?style=flat-square&label=CI&labelColor=0E2A1F&color=0E2A1F)](https://github.com/raulpop-codes/MicrocontrollerFirmDatabase/actions/workflows/ci.yml)
 
